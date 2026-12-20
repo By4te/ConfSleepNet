@@ -40,8 +40,8 @@ Tian2026Conflict,
 title={A Conflict-aware Evidential Framework for Reliable Sleep Stage Classification},
 author={Yunzhi Tian, Dekui Wang, Jun Feng, Qirong Bo, Wei Zhou, Xingxing Hao},
 booktitle={Proceedings of the 43rd International Conference on Machine Learning},
-pages={},
+pages={120975--120993},
 year={2026},
-volume={},
+volume={306},
 }
 ```
